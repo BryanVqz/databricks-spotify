@@ -152,3 +152,171 @@
 [2025-08-20T21:48:41.661+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:48:41.661+0000] {dag.py:3036} INFO - Sync 1 DAGs
 [2025-08-20T21:48:41.666+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:48:41.666+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
 [2025-08-20T21:48:41.675+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.028 seconds
+[2025-08-20T21:49:12.267+0000] {processor.py:161} INFO - Started process (PID=1295) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:49:12.268+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:49:12.271+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:49:12.271+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:49:12.273+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:49:12.284+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:49:12.284+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:49:12.290+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:49:12.289+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:49:12.297+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.032 seconds
+[2025-08-20T21:49:42.655+0000] {processor.py:161} INFO - Started process (PID=1351) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:49:42.656+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:49:42.656+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:49:42.656+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:49:42.659+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:49:42.668+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:49:42.668+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:49:42.672+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:49:42.672+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:49:42.684+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.031 seconds
+[2025-08-20T21:50:13.032+0000] {processor.py:161} INFO - Started process (PID=1407) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:50:13.032+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:50:13.034+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:50:13.034+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:50:13.038+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:50:13.047+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:50:13.047+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:50:13.053+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:50:13.053+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:50:13.059+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.029 seconds
+[2025-08-20T21:50:43.618+0000] {processor.py:161} INFO - Started process (PID=1463) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:50:43.619+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:50:43.620+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:50:43.619+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:50:43.622+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:50:43.632+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:50:43.632+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:50:43.637+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:50:43.637+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:50:43.644+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.027 seconds
+[2025-08-20T21:51:14.013+0000] {processor.py:161} INFO - Started process (PID=1519) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:51:14.014+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:51:14.015+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:51:14.015+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:51:14.018+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:51:14.027+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:51:14.027+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:51:14.032+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:51:14.032+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:51:14.039+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.028 seconds
+[2025-08-20T21:51:44.465+0000] {processor.py:161} INFO - Started process (PID=1575) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:51:44.466+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:51:44.466+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:51:44.466+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:51:44.469+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:51:44.477+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:51:44.477+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:51:44.484+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:51:44.484+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:51:44.491+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.028 seconds
+[2025-08-20T21:52:14.898+0000] {processor.py:161} INFO - Started process (PID=1631) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:52:14.899+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:52:14.900+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:52:14.900+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:52:14.902+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:52:14.913+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:52:14.913+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:52:14.919+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:52:14.918+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:52:14.926+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.029 seconds
+[2025-08-20T21:52:45.266+0000] {processor.py:161} INFO - Started process (PID=1687) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:52:45.267+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:52:45.267+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:52:45.267+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:52:45.270+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:52:45.278+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:52:45.278+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:52:45.284+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:52:45.283+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:52:45.293+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.029 seconds
+[2025-08-20T21:53:15.773+0000] {processor.py:161} INFO - Started process (PID=1743) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:53:15.774+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:53:15.774+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:53:15.774+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:53:15.777+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:53:15.788+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:53:15.788+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:53:15.793+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:53:15.793+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:53:15.800+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.029 seconds
+[2025-08-20T21:53:46.171+0000] {processor.py:161} INFO - Started process (PID=1799) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:53:46.174+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:53:46.175+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:53:46.175+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:53:46.177+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:53:46.190+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:53:46.189+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:53:46.195+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:53:46.195+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:53:46.203+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.034 seconds
+[2025-08-20T21:54:16.656+0000] {processor.py:161} INFO - Started process (PID=1855) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:54:16.657+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:54:16.658+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:54:16.658+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:54:16.660+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:54:16.669+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:54:16.669+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:54:16.674+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:54:16.674+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:54:16.681+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.027 seconds
+[2025-08-20T21:54:47.064+0000] {processor.py:161} INFO - Started process (PID=1911) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:54:47.067+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:54:47.069+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:54:47.069+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:54:47.071+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:54:47.083+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:54:47.083+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:54:47.088+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:54:47.088+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:54:47.095+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.032 seconds
+[2025-08-20T21:55:17.528+0000] {processor.py:161} INFO - Started process (PID=1967) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:55:17.529+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:55:17.531+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:55:17.530+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:55:17.533+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:55:17.543+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:55:17.543+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:55:17.548+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:55:17.547+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:55:17.554+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.027 seconds
+[2025-08-20T21:55:47.898+0000] {processor.py:161} INFO - Started process (PID=2023) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:55:47.899+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:55:47.900+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:55:47.900+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:55:47.902+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:55:47.911+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:55:47.911+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:55:47.915+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:55:47.915+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:55:47.922+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.025 seconds
+[2025-08-20T21:56:18.318+0000] {processor.py:161} INFO - Started process (PID=2079) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:56:18.320+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:56:18.321+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:56:18.321+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:56:18.324+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:56:18.335+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:56:18.334+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:56:18.339+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:56:18.339+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:56:18.345+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.029 seconds
+[2025-08-20T21:56:48.721+0000] {processor.py:161} INFO - Started process (PID=2135) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:56:48.722+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:56:48.723+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:56:48.723+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:56:48.725+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:56:48.734+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:56:48.734+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:56:48.739+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:56:48.739+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:56:48.748+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.029 seconds
+[2025-08-20T21:57:19.059+0000] {processor.py:161} INFO - Started process (PID=2191) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:57:19.061+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:57:19.062+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:57:19.062+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:57:19.065+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:57:19.076+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:57:19.076+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:57:19.081+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:57:19.081+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:57:19.087+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.029 seconds
+[2025-08-20T21:57:49.469+0000] {processor.py:161} INFO - Started process (PID=2247) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:57:49.470+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:57:49.470+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:57:49.470+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:57:49.473+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:57:49.481+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:57:49.481+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:57:49.486+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:57:49.486+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:57:49.497+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.030 seconds
+[2025-08-20T21:58:19.925+0000] {processor.py:161} INFO - Started process (PID=2303) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:58:19.927+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:58:19.927+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:58:19.927+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:58:19.930+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:58:19.939+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:58:19.939+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:58:19.944+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:58:19.944+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:58:19.953+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.030 seconds
+[2025-08-20T21:58:50.321+0000] {processor.py:161} INFO - Started process (PID=2359) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:58:50.322+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:58:50.323+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:58:50.323+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:58:50.325+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:58:50.337+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:58:50.337+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:58:50.343+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:58:50.343+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:58:50.350+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.030 seconds
+[2025-08-20T21:59:20.876+0000] {processor.py:161} INFO - Started process (PID=2415) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:59:20.877+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:59:20.879+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:59:20.879+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:59:20.881+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:59:20.891+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:59:20.891+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:59:20.895+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:59:20.895+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:59:20.902+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.027 seconds
+[2025-08-20T21:59:51.300+0000] {processor.py:161} INFO - Started process (PID=2471) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:59:51.301+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T21:59:51.302+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:59:51.302+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:59:51.304+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T21:59:51.315+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:59:51.315+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:59:51.320+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:59:51.320+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T21:59:51.330+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.031 seconds
+[2025-08-20T22:00:21.804+0000] {processor.py:161} INFO - Started process (PID=2527) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T22:00:21.804+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T22:00:21.805+0000] {logging_mixin.py:188} INFO - [2025-08-20T22:00:21.805+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T22:00:21.807+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T22:00:21.819+0000] {logging_mixin.py:188} INFO - [2025-08-20T22:00:21.819+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T22:00:21.824+0000] {logging_mixin.py:188} INFO - [2025-08-20T22:00:21.823+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T22:00:21.834+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.032 seconds
+[2025-08-20T22:00:52.249+0000] {processor.py:161} INFO - Started process (PID=2583) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T22:00:52.252+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-08-20T22:00:52.253+0000] {logging_mixin.py:188} INFO - [2025-08-20T22:00:52.253+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T22:00:52.257+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-08-20T22:00:52.267+0000] {logging_mixin.py:188} INFO - [2025-08-20T22:00:52.267+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T22:00:52.273+0000] {logging_mixin.py:188} INFO - [2025-08-20T22:00:52.273+0000] {dag.py:3823} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-08-20T22:00:52.280+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.033 seconds

@@ -152,3 +152,171 @@
 [2025-08-20T21:48:42.110+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:48:42.110+0000] {dag.py:3036} INFO - Sync 1 DAGs
 [2025-08-20T21:48:42.119+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:48:42.119+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
 [2025-08-20T21:48:42.126+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.031 seconds
+[2025-08-20T21:49:12.718+0000] {processor.py:161} INFO - Started process (PID=1312) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:49:12.719+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:49:12.720+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:49:12.720+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:49:12.723+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:49:12.735+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:49:12.735+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:49:12.745+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:49:12.745+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:49:12.755+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.038 seconds
+[2025-08-20T21:49:43.058+0000] {processor.py:161} INFO - Started process (PID=1368) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:49:43.059+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:49:43.060+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:49:43.060+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:49:43.063+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:49:43.075+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:49:43.075+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:49:43.084+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:49:43.084+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:49:43.090+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.034 seconds
+[2025-08-20T21:50:13.490+0000] {processor.py:161} INFO - Started process (PID=1424) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:50:13.491+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:50:13.492+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:50:13.491+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:50:13.495+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:50:13.503+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:50:13.503+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:50:13.512+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:50:13.512+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:50:13.518+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.030 seconds
+[2025-08-20T21:50:44.028+0000] {processor.py:161} INFO - Started process (PID=1480) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:50:44.028+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:50:44.029+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:50:44.029+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:50:44.033+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:50:44.042+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:50:44.042+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:50:44.051+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:50:44.050+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:50:44.057+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.031 seconds
+[2025-08-20T21:51:14.442+0000] {processor.py:161} INFO - Started process (PID=1536) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:51:14.443+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:51:14.444+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:51:14.444+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:51:14.447+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:51:14.458+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:51:14.458+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:51:14.466+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:51:14.466+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:51:14.472+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.032 seconds
+[2025-08-20T21:51:44.898+0000] {processor.py:161} INFO - Started process (PID=1592) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:51:44.899+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:51:44.899+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:51:44.899+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:51:44.903+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:51:44.911+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:51:44.911+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:51:44.919+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:51:44.918+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:51:44.925+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.028 seconds
+[2025-08-20T21:52:15.311+0000] {processor.py:161} INFO - Started process (PID=1648) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:52:15.311+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:52:15.313+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:52:15.313+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:52:15.316+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:52:15.326+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:52:15.326+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:52:15.335+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:52:15.335+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:52:15.342+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.033 seconds
+[2025-08-20T21:52:45.737+0000] {processor.py:161} INFO - Started process (PID=1704) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:52:45.740+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:52:45.741+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:52:45.740+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:52:45.744+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:52:45.753+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:52:45.753+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:52:45.763+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:52:45.763+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:52:45.772+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.036 seconds
+[2025-08-20T21:53:16.230+0000] {processor.py:161} INFO - Started process (PID=1760) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:53:16.231+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:53:16.231+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:53:16.231+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:53:16.234+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:53:16.243+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:53:16.243+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:53:16.253+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:53:16.253+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:53:16.260+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.032 seconds
+[2025-08-20T21:53:46.618+0000] {processor.py:161} INFO - Started process (PID=1816) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:53:46.619+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:53:46.621+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:53:46.621+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:53:46.625+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:53:46.637+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:53:46.637+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:53:46.645+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:53:46.645+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:53:46.657+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.041 seconds
+[2025-08-20T21:54:17.082+0000] {processor.py:161} INFO - Started process (PID=1872) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:54:17.083+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:54:17.083+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:54:17.083+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:54:17.088+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:54:17.099+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:54:17.099+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:54:17.108+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:54:17.108+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:54:17.115+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.035 seconds
+[2025-08-20T21:54:47.520+0000] {processor.py:161} INFO - Started process (PID=1928) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:54:47.520+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:54:47.521+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:54:47.521+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:54:47.525+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:54:47.536+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:54:47.536+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:54:47.545+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:54:47.545+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:54:47.553+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.034 seconds
+[2025-08-20T21:55:17.968+0000] {processor.py:161} INFO - Started process (PID=1984) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:55:17.969+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:55:17.970+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:55:17.970+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:55:17.973+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:55:17.984+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:55:17.984+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:55:17.992+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:55:17.992+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:55:17.998+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.032 seconds
+[2025-08-20T21:55:48.349+0000] {processor.py:161} INFO - Started process (PID=2040) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:55:48.353+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:55:48.354+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:55:48.354+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:55:48.358+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:55:48.368+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:55:48.368+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:55:48.379+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:55:48.379+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:55:48.387+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.039 seconds
+[2025-08-20T21:56:18.761+0000] {processor.py:161} INFO - Started process (PID=2096) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:56:18.761+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:56:18.762+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:56:18.762+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:56:18.766+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:56:18.776+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:56:18.776+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:56:18.785+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:56:18.785+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:56:18.793+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.034 seconds
+[2025-08-20T21:56:49.175+0000] {processor.py:161} INFO - Started process (PID=2152) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:56:49.176+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:56:49.177+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:56:49.177+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:56:49.180+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:56:49.188+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:56:49.188+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:56:49.197+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:56:49.197+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:56:49.207+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.034 seconds
+[2025-08-20T21:57:19.509+0000] {processor.py:161} INFO - Started process (PID=2208) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:57:19.510+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:57:19.511+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:57:19.511+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:57:19.514+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:57:19.523+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:57:19.523+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:57:19.533+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:57:19.533+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:57:19.542+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.034 seconds
+[2025-08-20T21:57:49.926+0000] {processor.py:161} INFO - Started process (PID=2264) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:57:49.927+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:57:49.928+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:57:49.928+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:57:49.931+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:57:49.939+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:57:49.939+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:57:49.950+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:57:49.950+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:57:49.958+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.034 seconds
+[2025-08-20T21:58:20.367+0000] {processor.py:161} INFO - Started process (PID=2320) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:58:20.368+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:58:20.369+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:58:20.369+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:58:20.372+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:58:20.382+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:58:20.382+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:58:20.391+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:58:20.391+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:58:20.398+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.032 seconds
+[2025-08-20T21:58:50.864+0000] {processor.py:161} INFO - Started process (PID=2376) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:58:50.865+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:58:50.866+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:58:50.866+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:58:50.870+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:58:50.881+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:58:50.881+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:58:50.889+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:58:50.889+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:58:50.896+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.033 seconds
+[2025-08-20T21:59:21.335+0000] {processor.py:161} INFO - Started process (PID=2432) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:59:21.336+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:59:21.337+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:59:21.337+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:59:21.341+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:59:21.349+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:59:21.349+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:59:21.358+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:59:21.357+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:59:21.367+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.033 seconds
+[2025-08-20T21:59:51.751+0000] {processor.py:161} INFO - Started process (PID=2488) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:59:51.752+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T21:59:51.753+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:59:51.753+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:59:51.756+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T21:59:51.766+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:59:51.766+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T21:59:51.775+0000] {logging_mixin.py:188} INFO - [2025-08-20T21:59:51.775+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T21:59:51.782+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.033 seconds
+[2025-08-20T22:00:22.225+0000] {processor.py:161} INFO - Started process (PID=2544) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T22:00:22.226+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T22:00:22.228+0000] {logging_mixin.py:188} INFO - [2025-08-20T22:00:22.228+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T22:00:22.231+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T22:00:22.243+0000] {logging_mixin.py:188} INFO - [2025-08-20T22:00:22.243+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T22:00:22.252+0000] {logging_mixin.py:188} INFO - [2025-08-20T22:00:22.252+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T22:00:22.259+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.036 seconds
+[2025-08-20T22:00:52.704+0000] {processor.py:161} INFO - Started process (PID=2600) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T22:00:52.704+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2025-08-20T22:00:52.705+0000] {logging_mixin.py:188} INFO - [2025-08-20T22:00:52.705+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T22:00:52.708+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py
+[2025-08-20T22:00:52.718+0000] {logging_mixin.py:188} INFO - [2025-08-20T22:00:52.718+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-20T22:00:52.725+0000] {logging_mixin.py:188} INFO - [2025-08-20T22:00:52.725+0000] {dag.py:3823} INFO - Setting next_dagrun for example_setup_teardown to 2025-08-19 00:00:00+00:00, run_after=2025-08-20 00:00:00+00:00
+[2025-08-20T22:00:52.811+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown.py took 0.109 seconds
